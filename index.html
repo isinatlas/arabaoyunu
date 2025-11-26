@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Araba Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="header">
+            <h1>🚗 Araba Oyunu</h1>
+            <div class="stats">
+                <div class="stat">
+                    <span>Puan:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="stat">
+                    <span>Hayat:</span>
+                    <span id="lives">3</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-area" id="gameArea">
+            <div class="player" id="player"></div>
+            <div class="enemies" id="enemies"></div>
+        </div>
+
+        <div class="info">
+            <p>⬅️ ➡️ ile sağa sola hareket et</p>
+            <p id="gameStatus"></p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
